@@ -94,7 +94,8 @@ STEP-8: Save and Export the Final Drawing
 
 
 ## OUTPUT:
-<img width="1013" height="712" alt="Screenshot 2026-11-16 033402" src="https://github.com/user-attachments/assets/f16dec17-29d8-4aa4-984d-ef170e51b98c" />
+<img width="1018" height="723" alt="Screenshot 2026-11-16 033445" src="https://github.com/user-attachments/assets/d364cc0e-de49-4e73-b792-43e01c1d7434" />
+
 
 
 ## RESULT:
